@@ -3,7 +3,7 @@
 
 ## Branch
 * team13: release 브랜치
-* be, fe, iOS: 클래스별 메인 브랜치
+* be/dev, fe/dev, iOS/dev: 클래스별 메인 브랜치
 * {클래스명}/feature/{기능명}: 기능별 브랜치 (e.g. `be/feature/api`)
 
 ## Commit
