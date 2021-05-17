@@ -4,7 +4,7 @@
 ## Branch
 * team13: release 브랜치
 * be, fe, iOS: 클래스별 메인 브랜치
-* {클래스명}/feature/{기능명}: 기능별 브랜치
+* {클래스명}/feature/{기능명}: 기능별 브랜치 (e.g. be/feature/api)
 
 ## Commit
 * 이슈 번호는 상황에 따라 자유롭게 작성
