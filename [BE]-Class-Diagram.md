@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/41663269/118828478-45f4bf80-b8f8-11eb-9321-28bb0095fc18.png)
+![](https://user-images.githubusercontent.com/41663269/118829697-4b9ed500-b8f9-11eb-8984-2ccb1e127c88.png)
 
 ### 21-05-19 오후 11:17
 - 엔티티를 담을 클래스를 다이어그램으로 그렸다
