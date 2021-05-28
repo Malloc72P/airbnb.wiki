@@ -13,6 +13,5 @@ Welcome to the airbnb wiki!
 
 ## 백엔드
 - [ERD](https://github.com/Malloc72P/airbnb/wiki/%5BBE%5D-Airbnb-Entity-Relationship-Diagram)
-- [Class Diagram](https://github.com/Malloc72P/airbnb/wiki/%5BBE%5D-Class-Diagram)
-- [Room Api Sequence Diagram](https://github.com/Malloc72P/airbnb/wiki/%5BBE%5D-%EC%88%99%EC%86%8C-API%EC%9D%98-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [API](https://github.com/Malloc72P/airbnb/wiki/%5BBE%5D-API-%EB%AA%A9%EB%A1%9D)
 
